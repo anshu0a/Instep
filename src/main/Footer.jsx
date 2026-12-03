@@ -17,7 +17,7 @@ export default function Footer({ scrollRef }) {
     const storedUser = localStorage.getItem("user");
     const user = storedUser ? JSON.parse(storedUser) : null;
     const username = user?.username || "";
-
+const demo ="hello";
     return (
         <footer className="instepFooter position-relative w-100">
 
